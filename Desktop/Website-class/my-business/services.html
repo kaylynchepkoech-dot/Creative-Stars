@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our services</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+    <div class="logo">Creative Stars</div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>  
+            <li><a href="services.html">Services</a></li>  
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    </header>
+
+<section id="products">
+    <h2 style="color: #f94144;font-weight: 100; font-size: xx-large;">
+        Discover some of our services:
+    </h2>
+
+    <div class="products">
+
+       <div class="product">
+          <img src="https://images.unsplash.com/photo-1681928411570-09b1bab3a6ac?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="product 1 image" class="product-image">
+            <h3>Logo design</h3>
+            <p>High quality and creative logo designs for your brand.</p>
+            <div class="price">Ksh 3500</div>
+            <br>
+            <a href="contact.html" class="btn">Inquire</a><br>
+       </div>
+
+       <div class="product">
+             <img src="https://images.unsplash.com/photo-1615153003398-c21e57a927bc?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="product image" class="product-image">
+             <h3>Invitation cards</h3>
+             <p>Beautiful and attractive invitation cards for special occasions.</p>
+             <div class="price">Ksh 2000</div>
+             <br>
+             <a href="contact.html" class="btn">Inquire</a><br>
+       </div>
+        
+       <div class="product">
+          <img src="https://images.unsplash.com/photo-1717079557046-f144cd4dd946?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="product 3 image" class="product-image">
+          <h3>Designing and creating learning flashcards</h3>
+          <p>Creative learning flashcards for effective learning</p>
+          <div class="price">Ksh 2500</div>
+          <a href="contact.html" class="btn">Inquire</a><br>
+       </div>
+
+    </div>
+
+    <br>
+    <a href="discover.html" class="disc" style="background-color: black;">Discover more &rarr;</a>
+
+</section>
+
+<style>
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    h1 {
+        color: #f94144;
+    }
+
+    p {
+        color: #f07167;
+    }
+
+    .main {
+        background-color: white;
+    }
+
+    body {
+        background-color: whitesmoke;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+    }
+
+
+    .products {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .product {
+        background-color: white;
+        padding: 15px;
+        border-radius: 8px;
+        width: 90%;
+        max-width: 350px;
+        text-align: center;
+    }
+
+    .product-image {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-bottom: 1rem;
+    }
+
+    /* Laptops: horizontal images */
+    @media screen and (min-width: 1024px) {
+        .products {
+            flex-direction: row;
+            justify-content: center;
+            align-items: stretch;
+        }
+
+        .product {
+            width: 30%;
+        }
+    }
+</style>
+
+<footer id="footer">
+    &copy; 2026 Creative Stars.All rights reserved.
+</footer>
+
+</body>
+</html>

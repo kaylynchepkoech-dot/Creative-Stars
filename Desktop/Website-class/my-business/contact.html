@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <header>
+    <div class="logo">Creative Stars</div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>  
+            <li><a href="services.html">Services</a></li>  
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+</header>
+    <style>
+        h1{
+            color: darkcyan;
+        }
+        p{
+           color: #40916c;
+        }
+        body{
+            background-color:#FFFBEB;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+    .btn{
+        background-color: pink;
+        
+
+        }
+    .btn:hover{
+        background: #f58f88;
+    }
+    * { box-sizing: border-box; }
+    
+        
+    </style>
+    
+    <h1>Contact us</h1>
+   <p>For more information, contact: 123 456 789 or email us :123@gmail.com</p>
+   <form>
+        <fieldset>
+            <legend style= "color : black;">About you</legend>
+            <label style="color: black;">Name: <input type="text"></label><br><br>
+            <label style="color: black;">Age: <input type="number" min="5" max="99"></label>
+           <p style="color: black; font-style: normal; font-family: none;"><label>Email: <input type="email" placeholder="you@example.com"></label></p>
+         </fieldset>
+     
+   <label for="msg" style="color: black;">Describe your design:</label><br>
+<textarea id="msg" name="msg" rows="4" cols="160" placeholder="Write here..."></textarea>
+
+<button type="submit" style="width: 100px;">Send</button>
+<br>
+</form>
+<a href="index.html" style="color: black;" class="btn">Back to homepage</a>
+<br>
+<br>
+<br>
+<br>
+
+    <footer id="footer" >
+        &copy; Creative Stars 2026. All rights reserved</footer>
+
+
+
+</body>
+</html>
