@@ -41,12 +41,12 @@
             gap: 5px;
         }
     .btn{
-        background-color: pink;
+        background-color: rgb(254, 211, 218);
         
 
         }
     .btn:hover{
-        background: #f58f88;
+        background: #ffeceb;
     }
     * { box-sizing: border-box; }
     
@@ -55,19 +55,42 @@
     
     <h1>Contact us</h1>
    <p>For more information, contact: 123 456 789 or email us :123@gmail.com</p>
-   <form>
-        <fieldset>
-            <legend style= "color : black;">About you</legend>
-            <label style="color: black;">Name: <input type="text"></label><br><br>
-            <label style="color: black;">Age: <input type="number" min="5" max="99"></label>
-           <p style="color: black; font-style: normal; font-family: none;"><label>Email: <input type="email" placeholder="you@example.com"></label></p>
-         </fieldset>
-     
+   <form id="contactForm">
+    <fieldset>
+        <legend style="color: black;">About you</legend>
+
+        <label style="color: black;">
+            Name:
+            <input type="text" name="name" required>
+        </label>
+
+        <br><br>
+
+        <label style="color: black;">
+            Age:
+            <input type="number" name="age" min="5" max="99" required>
+        </label>
+
+        <br><br>
+
+        <label style="color: black;">
+            Email:
+            <input type="email" name="email"
+                   placeholder="you@example.com" required>
+        </label>
+
+    </fieldset>
+
    <label for="msg" style="color: black;">Describe your design:</label><br>
 <textarea id="msg" name="msg" rows="4" cols="160" placeholder="Write here..."></textarea>
-
+<br>
 <button type="submit" style="width: 100px;">Send</button>
 <br>
+</form>
+<div id="successMessage" style="display: none; color: green;">
+    <div class="success-icon">&#10004;</div>
+    <h3 style="color: green; text-align: center;">Message Sent Successfully!</h3>
+</div>
 </form>
 <a href="index.html" style="color: black;" class="btn">Back to homepage</a>
 <br>
@@ -79,6 +102,12 @@
         &copy; Creative Stars 2026. All rights reserved</footer>
 
 
-
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    document.getElementById("successMessage").style.display = "block";
+    this.reset();
+});
+</script>
 </body>
 </html>
