@@ -1,113 +1,379 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact us</title>
+    <title>Contact Us | Creative Stars</title>
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: #FFFBEB;
+            color: #344B49;
+            line-height: 1.7;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        /* INTRODUCTION */
+
+        .contact-intro {
+            text-align: center;
+            padding: 65px 20px 35px;
+        }
+
+        .contact-intro h1 {
+            color: darkcyan;
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .contact-intro p {
+            color: #52645F;
+            max-width: 650px;
+            margin: auto;
+            font-size: 16px;
+        }
+
+        /* MAIN CONTACT AREA */
+
+        .contact-container {
+            max-width: 1050px;
+            margin: 20px auto 70px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 30px;
+            align-items: stretch;
+        }
+
+        /* CONTACT INFORMATION */
+
+        .contact-info {
+            background: darkcyan;
+            color: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+        }
+
+        .contact-info h2 {
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .contact-info > p {
+            color: #E6E6E6;
+            margin-bottom: 35px;
+        }
+
+        .info-item {
+            margin-bottom: 25px;
+        }
+
+        .info-item h3 {
+            color: #F07167;
+            font-size: 17px;
+            margin-bottom: 5px;
+        }
+
+        .info-item p {
+            color: white;
+            overflow-wrap: anywhere;
+        }
+
+        /* FORM */
+
+        .contact-form {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.07);
+        }
+
+        .contact-form h2 {
+            color: darkcyan;
+            font-size: 25px;
+            margin-bottom: 8px;
+        }
+
+        .form-description {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #344B49;
+            font-weight: 600;
+            margin-bottom: 7px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #D5DDDA;
+            border-radius: 7px;
+            font-size: 15px;
+            font-family: inherit;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: darkcyan;
+            box-shadow: 0 0 0 3px rgba(0,139,139,0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 130px;
+        }
+
+        /* BUTTON */
+
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            background: #F07167;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #C94F49;
+            transform: translateY(-2px);
+        }
+
+        /* SUCCESS MESSAGE */
+
+        #successMessage {
+            display: none;
+            text-align: center;
+            padding: 25px;
+            background: #E8F8F5;
+            border-radius: 10px;
+            margin-top: 20px;
+            color: #006D68;
+        }
+
+        .success-icon {
+            background: #28A745;
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 12px;
+            font-size: 25px;
+        }
+
+       
+
+        /* RESPONSIVENESS */
+
+        @media screen and (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            nav a {
+                font-size: 14px;
+            }
+
+            .contact-intro {
+                padding: 45px 20px 25px;
+            }
+
+            .contact-intro h1 {
+                font-size: 30px;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+                margin-top: 15px;
+            }
+
+            .contact-info,
+            .contact-form {
+                padding: 25px;
+            }
+        }
+    </style>
 </head>
 
-
 <body>
+
+    <!-- HEADER -->
+
     <header>
-    <div class="logo">Creative Stars</div>
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>  
-            <li><a href="services.html">Services</a></li>  
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
+        <div class="logo">Creative Stars</div>
 
-</header>
-    <style>
-        h1{
-            color: darkcyan;
-        }
-        p{
-           color: #40916c;
-        }
-        body{
-            background-color:#FFFBEB;
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            display: flex;
-            flex-direction: column;
-            gap: 5px;
-        }
-    .btn{
-        background-color: rgb(254, 211, 218);
-        
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-        }
-    .btn:hover{
-        background: #ffeceb;
-    }
-    * { box-sizing: border-box; }
-    
-        
-    </style>
-    
-    <h1>Contact us</h1>
-   <p>For more information, contact: 123 456 789 or email us :123@gmail.com</p>
-   <form id="contactForm">
-    <fieldset>
-        <legend style="color: black;">About you</legend>
+    <!-- INTRODUCTION -->
 
-        <label style="color: black;">
-            Name:
-            <input type="text" name="name" required>
-        </label>
+    <section class="contact-intro">
+        <h1>Get In Touch With Us</h1>
 
-        <br><br>
+        <p>
+            Have a project in mind or need a creative design?
+            We would love to hear from you. Contact Creative Stars
+            and let us bring your ideas to life.
+        </p>
+    </section>
 
-        <label style="color: black;">
-            Age:
-            <input type="number" name="age" min="5" max="99" required>
-        </label>
+    <!-- CONTACT CONTENT -->
 
-        <br><br>
+    <main class="contact-container">
 
-        <label style="color: black;">
-            Email:
-            <input type="email" name="email"
-                   placeholder="you@example.com" required>
-        </label>
+        <div class="contact-info">
 
-    </fieldset>
+            <h2>Let's Talk!</h2>
 
-   <label for="msg" style="color: black;">Describe your design:</label><br>
-<textarea id="msg" name="msg" rows="4" cols="160" placeholder="Write here..."></textarea>
-<br>
-<button type="submit" style="width: 100px;">Send</button>
-<br>
-</form>
-<div id="successMessage" style="display: none; color: green;">
-    <div class="success-icon">&#10004;</div>
-    <h3 style="color: green; text-align: center;">Message Sent Successfully!</h3>
-</div>
-</form>
-<a href="index.html" style="color: black;" class="btn">Back to homepage</a>
-<br>
-<br>
-<br>
-<br>
+            <p>
+                We are always ready to help you with your creative
+                projects. Reach out to us through the details below.
+            </p>
 
-    <footer id="footer" >
-        &copy; Creative Stars 2026. All rights reserved</footer>
+            <div class="info-item">
+                <h3> Phone Number</h3>
+                <p>123 456 789</p>
+            </div>
 
+            <div class="info-item">
+                <h3>✉ Email Address</h3>
+                <p>creativestars@gmail.com</p>
+            </div>
 
-<script>
-document.getElementById("contactForm").addEventListener("submit", function(e) {
-    e.preventDefault();
-    document.getElementById("successMessage").style.display = "block";
-    this.reset();
-});
-</script>
+            <div class="info-item">
+                <h3> Our Services</h3>
+                <p>
+                    Logo design, invitation cards, posters,
+                    websites and learning flashcards.
+                </p>
+            </div>
+
+            <div class="info-item">
+                <h3> Our Promise</h3>
+                <p>Creativity, quality and customer satisfaction.</p>
+            </div>
+
+        </div>
+
+        <!-- CONTACT FORM -->
+
+        <div class="contact-form">
+
+            <h2>Send Us a Message</h2>
+
+            <p class="form-description">
+                Fill in the form below and tell us what you need.
+            </p>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                    name="name" placeholder="Enter your full name"
+                    required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                    name="email" placeholder="you@example.com"
+                    required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone"
+                    name="phone" placeholder="Enter your phone number">
+                </div>
+
+                <div class="form-group">
+                    <label for="msg">Tell Us About Your Project</label>
+                    <textarea id="msg" name="msg"
+                    placeholder="Describe the design or service you need..."
+                    required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Send Message
+                </button>
+
+            </form>
+
+            <div id="successMessage">
+                <div class="success-icon">&#10004;</div>
+                <h3>Message Sent Successfully!</h3>
+                <p>Thank you for contacting Creative Stars.</p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+        &copy; 2026 Creative Stars. All rights reserved.
+    </footer>
+
+    <script>
+        document.getElementById("contactForm")
+        .addEventListener("submit", function(e) {
+
+            e.preventDefault();
+
+            document.getElementById("successMessage")
+            .style.display = "block";
+
+            this.reset();
+
+        });
+    </script>
+
 </body>
 </html>
