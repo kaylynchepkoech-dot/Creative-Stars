@@ -1,382 +1,419 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us | Creative Stars</title>
+
+    <title>Our Services | Creative Stars</title>
+
     <link rel="stylesheet" href="style.css">
 
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+
+    /* GENERAL STYLING */
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background: linear-gradient(135deg, #F0FAF7, #FFF4F0);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #344B49;
+        line-height: 1.7;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+     nav a.active {
+        color: white;
+    }
+
+    /* SERVICES INTRODUCTION */
+
+    #products {
+        width: 100%;
+        max-width: 1200px;
+        margin: auto;
+        padding: 75px 5%;
+        text-align: center;
+    }
+
+    .section-label {
+        display: inline-block;
+        background: rgba(240,113,103,0.13);
+        color: #F07167;
+        padding: 7px 20px;
+        border-radius: 25px;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        margin-bottom: 18px;
+    }
+
+    #products h2 {
+        color: #183E3B;
+        font-size: 38px;
+        font-weight: 800;
+        margin-bottom: 12px;
+        line-height: 1.3;
+    }
+
+    .section-description {
+        color: #52645F;
+        font-size: 16px;
+        max-width: 680px;
+        margin: 0 auto 50px;
+    }
+
+    /* PRODUCT CARDS */
+
+    .products {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+        align-items: stretch;
+    }
+
+    .product {
+        background: white;
+        padding: 18px;
+        border-radius: 18px;
+        text-align: center;
+        box-shadow: 0 6px 25px rgba(0,0,0,0.06);
+        transition: 0.3s ease;
+        border-bottom: 5px solid #008B8B;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    .product:nth-child(2) {
+        border-bottom-color: #F07167;
+    }
+
+    .product:nth-child(3) {
+        border-bottom-color: #D6A342;
+    }
+
+    .product:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.11);
+    }
+
+    .product-image {
+        width: 100%;
+        height: 210px;
+        object-fit: cover;
+        border-radius: 12px;
+        margin-bottom: 22px;
+        transition: 0.3s;
+    }
+
+    .product:hover .product-image {
+        transform: scale(1.02);
+    }
+
+    .product h3 {
+        color: #006D68;
+        font-size: 21px;
+        margin-bottom: 12px;
+        line-height: 1.4;
+        min-height: 58px;
+    }
+
+    .product p {
+        color: #52645F;
+        font-size: 14px;
+        margin-bottom: 22px;
+    }
+
+    /* PRICE */
+
+    .price {
+        color: #F07167;
+        font-size: 22px;
+        font-weight: 800;
+        margin-top: auto;
+        margin-bottom: 18px;
+    }
+
+    /* INQUIRE BUTTON */
+
+    .btn {
+        display: inline-block;
+        background: linear-gradient(135deg, #F07167, #E45B68);
+        color: white;
+        text-decoration: none;
+        padding: 12px 25px;
+        width: 100%;
+        border-radius: 30px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #006D68;
+        transform: translateY(-3px);
+    }
+
+    /* DISCOVER MORE SECTION */
+
+    .discover {
+        background: linear-gradient(135deg, #E8F8F5, #FFF0F0);
+        padding: 50px 25px;
+        margin-top: 65px;
+        border-radius: 20px;
+        text-align: center;
+        border: 1px solid rgba(0,139,139,0.08);
+    }
+
+    .discover h3 {
+        color: #183E3B;
+        font-size: 28px;
+        margin-bottom: 12px;
+    }
+
+    .discover p {
+        color: #52645F;
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    .disc {
+        display: inline-block;
+        background: #F07167;
+        color: white;
+        text-decoration: none;
+        padding: 13px 32px;
+        border-radius: 30px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .disc:hover {
+        background: #006D68;
+        transform: translateY(-3px);
+    }
+
+
+
+    /* TABLET RESPONSIVENESS */
+
+    @media screen and (max-width: 900px) {
+
+        .products {
+            grid-template-columns: repeat(2, 1fr);
         }
 
-        body {
-            font-family: 'Segoe UI', Tahoma, sans-serif;
-            background: #FFFBEB;
-            color: #344B49;
-            line-height: 1.7;
+        #products h2 {
+            font-size: 32px;
         }
 
-        nav a:hover {
-            color: white;
+    }
+
+    /* MOBILE RESPONSIVENESS */
+
+    @media screen and (max-width: 600px) {
+
+        header {
+            flex-direction: column;
+            gap: 12px;
+            padding: 17px 12px;
         }
 
-        /* INTRODUCTION */
-
-        .contact-intro {
-            text-align: center;
-            padding: 65px 20px 35px;
+        .logo {
+            font-size: 23px;
         }
 
-        .contact-intro h1 {
-            color: darkcyan;
-            font-size: 38px;
-            margin-bottom: 12px;
+        nav ul {
+            gap: 16px;
+            flex-wrap: wrap;
+            justify-content: center;
         }
 
-        .contact-intro p {
-            color: #52645F;
-            max-width: 650px;
-            margin: auto;
-            font-size: 16px;
+        nav a {
+            font-size: 13px;
         }
 
-        /* MAIN CONTACT AREA */
-
-        .contact-container {
-            max-width: 1050px;
-            margin: 20px auto 70px;
-            padding: 0 20px;
-            display: grid;
-            grid-template-columns: 0.8fr 1.2fr;
-            gap: 30px;
-            align-items: stretch;
+        #products {
+            padding: 50px 6%;
         }
 
-        /* CONTACT INFORMATION */
-
-        .contact-info {
-            background: teal;
-            color: white;
-            padding: 40px 30px;
-            border-radius: 15px;
+        #products h2 {
+            font-size: 28px;
         }
 
-        .contact-info h2 {
-            font-size: 25px;
-            margin-bottom: 15px;
-        }
-
-        .contact-info > p {
-            color: #E6E6E6;
+        .section-description {
+            font-size: 14px;
             margin-bottom: 35px;
         }
 
-        .info-item {
-            margin-bottom: 25px;
+        .products {
+            grid-template-columns: 1fr;
+            gap: 22px;
         }
 
-        .info-item h3 {
-            color: #F07167;
-            font-size: 17px;
-            margin-bottom: 5px;
-        }
-
-        .info-item p {
-            color: white;
-            overflow-wrap: anywhere;
-        }
-
-        /* FORM */
-
-        .contact-form {
-            background: white;
-            padding: 35px;
-            border-radius: 15px;
-            box-shadow: 0 5px 25px rgba(0,0,0,0.07);
-        }
-
-        .contact-form h2 {
-            color: darkcyan;
-            font-size: 25px;
-            margin-bottom: 8px;
-        }
-
-        .form-description {
-            color: #777;
-            font-size: 14px;
-            margin-bottom: 25px;
-        }
-
-        .form-group {
-            margin-bottom: 20px;
-        }
-
-        .form-group label {
-            display: block;
-            color: #344B49;
-            font-weight: 600;
-            margin-bottom: 7px;
-        }
-
-        .form-group input,
-        .form-group textarea {
+        .product {
             width: 100%;
-            padding: 13px;
-            border: 1px solid #D5DDDA;
-            border-radius: 7px;
-            font-size: 15px;
-            font-family: inherit;
-            outline: none;
-            transition: 0.3s;
         }
 
-        .form-group input:focus,
-        .form-group textarea:focus {
-            border-color: darkcyan;
-            box-shadow: 0 0 0 3px rgba(0,139,139,0.1);
+        .product-image {
+            height: 220px;
         }
 
-        .form-group textarea {
-            resize: vertical;
-            min-height: 130px;
+        .product h3 {
+            min-height: auto;
         }
 
-        /* BUTTON */
-
-        .submit-btn {
-            width: 100%;
-            padding: 14px;
-            background: #F07167;
-            color: white;
-            border: none;
-            border-radius: 7px;
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
-            transition: 0.3s;
+        .discover {
+            padding: 38px 18px;
+            margin-top: 45px;
         }
 
-        .submit-btn:hover {
-            background: #C94F49;
-            transform: translateY(-2px);
+        .discover h3 {
+            font-size: 23px;
         }
 
-        /* SUCCESS MESSAGE */
+    }
 
-        #successMessage {
-            display: none;
-            text-align: center;
-            padding: 25px;
-            background: #E8F8F5;
-            border-radius: 10px;
-            margin-top: 20px;
-            color: #006D68;
-        }
-
-        .success-icon {
-            background: #28A745;
-            color: white;
-            width: 45px;
-            height: 45px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 12px;
-            font-size: 25px;
-        }
-
-       
-
-        /* RESPONSIVENESS */
-
-        @media screen and (max-width: 700px) {
-
-            header {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            nav ul {
-                gap: 15px;
-                flex-wrap: wrap;
-                justify-content: center;
-            }
-
-            nav a {
-                font-size: 14px;
-            }
-
-            .contact-intro {
-                padding: 45px 20px 25px;
-            }
-
-            .contact-intro h1 {
-                font-size: 30px;
-            }
-
-            .contact-container {
-                grid-template-columns: 1fr;
-                margin-top: 15px;
-            }
-
-            .contact-info,
-            .contact-form {
-                padding: 25px;
-            }
-        }
-             nav a.active {
-        color: white;
-             }
     </style>
 </head>
 
 <body>
 
-    <!-- HEADER -->
+<!-- HEADER -->
 
-    <header>
-        <div class="logo">Creative Stars</div>
+<header>
 
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="services.html">Services</a></li>
-                <li><a href="contact.html" class="active">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+    <div class="logo">Creative Stars</div>
 
-    <!-- INTRODUCTION -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html" class="active">Services</a></li>
+            
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
 
-    <section class="contact-intro">
-        <h1>Get In Touch With Us</h1>
+</header>
 
-        <p>
-            Have a project in mind or need a creative design?
-            We would love to hear from you. Contact Creative Stars
-            and let us bring your ideas to life.
-        </p>
-    </section>
 
-    <!-- CONTACT CONTENT -->
+<!-- SERVICES SECTION -->
 
-    <main class="contact-container">
+<section id="products">
 
-        <div class="contact-info">
+    <h2>Discover Our Services</h2>
 
-            <h2>Let's Talk!</h2>
+    <p class="section-description">
+        Explore our creative solutions designed to bring your ideas to life.
+        We combine creativity, quality and originality to deliver designs
+        that make a lasting impression.
+    </p>
+
+
+    <div class="products">
+
+        <!-- LOGO DESIGN -->
+
+        <div class="product">
+
+            <img src="https://images.unsplash.com/photo-1681928411570-09b1bab3a6ac?w=600&auto=format&fit=crop&q=60"
+            alt="Logo design" class="product-image">
+
+            <h3>Logo Design</h3>
 
             <p>
-                We are always ready to help you with your creative
-                projects. Reach out to us through the details below.
+                High quality and creative logo designs
+                for your brand.
             </p>
 
-            <div class="info-item">
-                <h3> Phone Number</h3>
-                <p>123 456 789</p>
-            </div>
+            <div class="price">Ksh 3,500</div>
 
-            <div class="info-item">
-                <h3>✉ Email Address</h3>
-                <p>creativestars@gmail.com</p>
-            </div>
-
-            <div class="info-item">
-                <h3> Our Services</h3>
-                <p>
-                    Logo design, invitation cards, posters,
-                    websites and learning flashcards.
-                </p>
-            </div>
-
-            <div class="info-item">
-                <h3> Our Promise</h3>
-                <p>Creativity, quality and customer satisfaction.</p>
-            </div>
+            <a href="contact.html" class="btn">Inquire Now</a>
 
         </div>
 
-        <!-- CONTACT FORM -->
 
-        <div class="contact-form">
+        <!-- INVITATION CARDS -->
 
-            <h2>Send Us a Message</h2>
+        <div class="product">
 
-            <p class="form-description">
-                Fill in the form below and tell us what you need.
+            <img src="https://images.unsplash.com/photo-1615153003398-c21e57a927bc?w=600&auto=format&fit=crop&q=60"
+            alt="Invitation cards" class="product-image">
+
+            <h3>Invitation Cards</h3>
+
+            <p>
+                Beautiful and attractive invitation cards
+                for your special occasions.
             </p>
 
-            <form id="contactForm">
+            <div class="price">Ksh 2,000</div>
 
-                <div class="form-group">
-                    <label for="name">Full Name</label>
-                    <input type="text" id="name"
-                    name="name" placeholder="Enter your full name"
-                    required>
-                </div>
-
-                <div class="form-group">
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email"
-                    name="email" placeholder="you@example.com"
-                    required>
-                </div>
-
-                <div class="form-group">
-                    <label for="phone">Phone Number</label>
-                    <input type="tel" id="phone"
-                    name="phone" placeholder="Enter your phone number">
-                </div>
-
-                <div class="form-group">
-                    <label for="msg">Tell Us About Your Project</label>
-                    <textarea id="msg" name="msg"
-                    placeholder="Describe the design or service you need..."
-                    required></textarea>
-                </div>
-
-                <button type="submit" class="submit-btn">
-                    Send Message
-                </button>
-
-            </form>
-
-            <div id="successMessage">
-                <div class="success-icon">&#10004;</div>
-                <h3>Message Sent Successfully!</h3>
-                <p>Thank you for contacting Creative Stars.</p>
-            </div>
+            <a href="contact.html" class="btn">Inquire Now</a>
 
         </div>
 
-    </main>
 
-    <!-- FOOTER -->
+        <!-- LEARNING FLASHCARDS -->
 
-    <footer id="footer">
-        &copy; 2026 Creative Stars. All rights reserved.
-    </footer>
+        <div class="product">
 
-    <script>
-        document.getElementById("contactForm")
-        .addEventListener("submit", function(e) {
+            <img src="https://images.unsplash.com/photo-1717079557046-f144cd4dd946?w=600&auto=format&fit=crop&q=60"
+            alt="Learning flashcards" class="product-image">
 
-            e.preventDefault();
+            <h3>Learning Flashcards</h3>
 
-            document.getElementById("successMessage")
-            .style.display = "block";
+            <p>
+                Creative learning flashcards designed
+                to make learning more effective.
+            </p>
 
-            this.reset();
+            <div class="price">Ksh 2,500</div>
 
-        });
-    </script>
+            <a href="contact.html" class="btn">Inquire Now</a>
+
+        </div>
+
+    </div>
+
+
+    <!-- DISCOVER MORE -->
+
+    <div class="discover">
+
+        <h3>Discover More With Us!</h3>
+
+        <p>
+            Explore more of our creative products and services
+            and let us bring your ideas to life.
+        </p>
+
+        <a href="discover.html" class="disc">
+            Discover More &rarr;
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer id="footer">
+    &copy; 2026 Creative Stars. All rights reserved.
+</footer>
+
 
 </body>
-</html>
