@@ -4,321 +4,379 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Our Services | Creative Stars</title>
-
+    <title>Contact Us | Creative Stars</title>
     <link rel="stylesheet" href="style.css">
 
-<style>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: #FFFBEB;
+            color: #344B49;
+            line-height: 1.7;
+        }
 
-html {
-    scroll-behavior: smooth;
-}
+        nav a:hover {
+            color: white;
+        }
 
-body {
-    background: linear-gradient(135deg, #F0FAF7, #FFF4F0);
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    color: #344B49;
-    line-height: 1.7;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-}
+        /* INTRODUCTION */
 
+        .contact-intro {
+            text-align: center;
+            padding: 65px 20px 35px;
+        }
 
-nav ul {
-    list-style: none;
-    display: flex;
-    gap: 25px;
-}
+        .contact-intro h1 {
+            color: darkcyan;
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
 
-nav a {
-    color: #F07167;
-    text-decoration: none;
-    font-weight: 600;
-    transition: 0.3s;
-}
+        .contact-intro p {
+            color: #52645F;
+            max-width: 650px;
+            margin: auto;
+            font-size: 16px;
+        }
 
+        /* MAIN CONTACT AREA */
 
+        .contact-container {
+            max-width: 1050px;
+            margin: 20px auto 70px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 30px;
+            align-items: stretch;
+        }
 
-#products {
-    width: 100%;
-    max-width: 1200px;
-    margin: auto;
-    padding: 65px 5%;
-    text-align: center;
-}
+        /* CONTACT INFORMATION */
 
+        .contact-info {
+            background: teal;
+            color: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+        }
 
+        .contact-info h2 {
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
 
-.section-description {
-    color: #52645F;
-    font-size: 17px;
-    margin-bottom: 40px;
-}
+        .contact-info > p {
+            color: #E6E6E6;
+            margin-bottom: 35px;
+        }
 
-.products {
-    display: flex;
-    justify-content: center;
-    align-items: stretch;
-    gap: 25px;
-    flex-wrap: wrap;
-}
+        .info-item {
+            margin-bottom: 25px;
+        }
 
-.product {
-    background: white;
-    padding: 18px;
-    border-radius: 16px;
-    width: 30%;
-    min-width: 250px;
-    max-width: 350px;
-    text-align: center;
-    box-shadow: 0 6px 22px rgba(0,0,0,0.07);
-    transition: 0.3s;
-    border-bottom: 4px solid #F07167;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
+        .info-item h3 {
+            color: #F07167;
+            font-size: 17px;
+            margin-bottom: 5px;
+        }
 
-.product:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
-}
+        .info-item p {
+            color: white;
+            overflow-wrap: anywhere;
+        }
 
+        /* FORM */
 
-.product-image {
-    width: 100%;
-    height: 190px;
-    object-fit: cover;
-    border-radius: 10px;
-    margin-bottom: 18px;
-}
+        .contact-form {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.07);
+        }
 
+        .contact-form h2 {
+            color: darkcyan;
+            font-size: 25px;
+            margin-bottom: 8px;
+        }
 
-.product h3 {
-    color: #006D68;
-    font-size: 20px;
-    margin-bottom: 10px;
-}
+        .form-description {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
 
-.product p {
-    color: #52645F;
-    font-size: 15px;
-    margin-bottom: 15px;
-}
+        .form-group {
+            margin-bottom: 20px;
+        }
 
+        .form-group label {
+            display: block;
+            color: #344B49;
+            font-weight: 600;
+            margin-bottom: 7px;
+        }
 
-.price {
-    color: #F07167;
-    font-size: 19px;
-    font-weight: bold;
-    margin-top: auto;
-    margin-bottom: 15px;
-}
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #D5DDDA;
+            border-radius: 7px;
+            font-size: 15px;
+            font-family: inherit;
+            outline: none;
+            transition: 0.3s;
+        }
 
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: darkcyan;
+            box-shadow: 0 0 0 3px rgba(0,139,139,0.1);
+        }
 
-.btn {
-    display: inline-block;
-    background: linear-gradient(135deg, #F07167, #E45B68);
-    color: white;
-    text-decoration: none;
-    padding: 11px 25px;
-    width: 100%;
-    border-radius: 25px;
-    font-weight: bold;
-    transition: 0.3s;
-}
+        .form-group textarea {
+            resize: vertical;
+            min-height: 130px;
+        }
 
-.btn:hover {
-    background: #006D68;
-    transform: translateY(-3px);
-}
+        /* BUTTON */
 
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            background: #F07167;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
 
-.discover {
-    background: #FFF0F0;
-    padding: 40px 20px;
-    margin-top: 45px;
-    border-radius: 15px;
-    text-align: center;
-}
+        .submit-btn:hover {
+            background: #C94F49;
+            transform: translateY(-2px);
+        }
 
-.discover h3 {
-    color: black;
-    font-size: 26px;
-    margin-bottom: 10px;
-}
+        /* SUCCESS MESSAGE */
 
-.discover p {
-    color: black;
-    margin-bottom: 20px;
-}
+        #successMessage {
+            display: none;
+            text-align: center;
+            padding: 25px;
+            background: #E8F8F5;
+            border-radius: 10px;
+            margin-top: 20px;
+            color: #006D68;
+        }
 
-.disc {
-    display: inline-block;
-    background: #F07167;
-    color: white;
-    text-decoration: none;
-    padding: 12px 28px;
-    border-radius: 25px;
-    font-weight: bold;
-    transition: 0.3s;
-}
+        .success-icon {
+            background: #28A745;
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 12px;
+            font-size: 25px;
+        }
 
-.disc:hover {
-    background: white;
-    color: #006D68;
-}
+       
 
+        /* RESPONSIVENESS */
 
-#footer {
-    background: #183E3B;
-    color: white;
-    text-align: center;
-    padding: 22px;
-    width: 100%;
-    margin-top: auto;
-    font-size: 14px;
-}
+        @media screen and (max-width: 700px) {
 
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
 
-@media screen and (max-width: 768px) {
+            nav ul {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
 
-    header {
-        flex-direction: column;
-        gap: 12px;
-    }
+            nav a {
+                font-size: 14px;
+            }
 
-    nav ul {
-        gap: 13px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
+            .contact-intro {
+                padding: 45px 20px 25px;
+            }
 
-    #products {
-        padding: 45px 5%;
-    }
+            .contact-intro h1 {
+                font-size: 30px;
+            }
 
-    #products h2 {
-        font-size: 27px ;
-    }
+            .contact-container {
+                grid-template-columns: 1fr;
+                margin-top: 15px;
+            }
 
-    .product {
-        width: 100%;
-        max-width: 400px;
-    }
-
-    .product-image {
-        height: 210px;
-    }
-
-    .discover h3 {
-        font-size: 22px;
-    }
-}
-
-</style>
+            .contact-info,
+            .contact-form {
+                padding: 25px;
+            }
+        }
+             nav a.active {
+        color: white;
+             }
+    </style>
 </head>
 
 <body>
 
-<!-- HEADER -->
+    <!-- HEADER -->
 
-<header>
-    <div class="logo">Creative Stars</div>
+    <header>
+        <div class="logo">Creative Stars</div>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-</header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
+    <!-- INTRODUCTION -->
 
-<section id="products">
+    <section class="contact-intro">
+        <h1>Get In Touch With Us</h1>
 
-    <h2>Discover some of our services:</h2>
+        <p>
+            Have a project in mind or need a creative design?
+            We would love to hear from you. Contact Creative Stars
+            and let us bring your ideas to life.
+        </p>
+    </section>
 
-    <p class="section-description">
-        Explore our creative solutions designed to bring your ideas to life.
-    </p>
+    <!-- CONTACT CONTENT -->
 
-    <div class="products">
+    <main class="contact-container">
 
-        <div class="product">
+        <div class="contact-info">
 
-            <img src="https://images.unsplash.com/photo-1681928411570-09b1bab3a6ac?w=600&auto=format&fit=crop&q=60"
-            alt="Logo design" class="product-image">
+            <h2>Let's Talk!</h2>
 
-            <h3>Logo design</h3>
+            <p>
+                We are always ready to help you with your creative
+                projects. Reach out to us through the details below.
+            </p>
 
-            <p>High quality and creative logo designs for your brand.</p>
+            <div class="info-item">
+                <h3> Phone Number</h3>
+                <p>123 456 789</p>
+            </div>
 
-            <div class="price">Ksh 3500</div>
+            <div class="info-item">
+                <h3>✉ Email Address</h3>
+                <p>creativestars@gmail.com</p>
+            </div>
 
-            <a href="contact.html" class="btn">Inquire</a>
+            <div class="info-item">
+                <h3> Our Services</h3>
+                <p>
+                    Logo design, invitation cards, posters,
+                    websites and learning flashcards.
+                </p>
+            </div>
 
-        </div>
-
-        <div class="product">
-
-            <img src="https://images.unsplash.com/photo-1615153003398-c21e57a927bc?w=600&auto=format&fit=crop&q=60"
-            alt="Invitation cards" class="product-image">
-
-            <h3>Invitation cards</h3>
-
-            <p>Beautiful and attractive invitation cards for special occasions.</p>
-
-            <div class="price">Ksh 2000</div>
-
-            <a href="contact.html" class="btn">Inquire</a>
-
-        </div>
-
-        <div class="product">
-
-            <img src="https://images.unsplash.com/photo-1717079557046-f144cd4dd946?w=600&auto=format&fit=crop&q=60"
-            alt="Learning flashcards" class="product-image">
-
-            <h3>Designing and creating learning flashcards</h3>
-
-            <p>Creative learning flashcards for effective learning</p>
-
-            <div class="price">Ksh 2500</div>
-
-            <a href="contact.html" class="btn">Inquire</a>
+            <div class="info-item">
+                <h3> Our Promise</h3>
+                <p>Creativity, quality and customer satisfaction.</p>
+            </div>
 
         </div>
 
-    </div>
+        <!-- CONTACT FORM -->
 
-    <div class="discover">
+        <div class="contact-form">
 
-        <h3>Discover more with us!</h3>
+            <h2>Send Us a Message</h2>
 
-        <p>Explore more of our creative products and services.</p>
+            <p class="form-description">
+                Fill in the form below and tell us what you need.
+            </p>
 
-        <a href="discover.html" class="disc">
-            Discover more &rarr;
-        </a>
+            <form id="contactForm">
 
-    </div>
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                    name="name" placeholder="Enter your full name"
+                    required>
+                </div>
 
-</section>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                    name="email" placeholder="you@example.com"
+                    required>
+                </div>
 
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone"
+                    name="phone" placeholder="Enter your phone number">
+                </div>
 
-<footer id="footer">
-    &copy; 2026 Creative Stars. All rights reserved.
-</footer>
+                <div class="form-group">
+                    <label for="msg">Tell Us About Your Project</label>
+                    <textarea id="msg" name="msg"
+                    placeholder="Describe the design or service you need..."
+                    required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Send Message
+                </button>
+
+            </form>
+
+            <div id="successMessage">
+                <div class="success-icon">&#10004;</div>
+                <h3>Message Sent Successfully!</h3>
+                <p>Thank you for contacting Creative Stars.</p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer id="footer">
+        &copy; 2026 Creative Stars. All rights reserved.
+    </footer>
+
+    <script>
+        document.getElementById("contactForm")
+        .addEventListener("submit", function(e) {
+
+            e.preventDefault();
+
+            document.getElementById("successMessage")
+            .style.display = "block";
+
+            this.reset();
+
+        });
+    </script>
 
 </body>
 </html>
